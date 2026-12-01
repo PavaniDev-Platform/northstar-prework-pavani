@@ -1,0 +1,21 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments & secrets
+venv/
+.venv/
+.env
+
+# Jupyter & local databases
+.ipynb_checkpoints/
+*.db
+*.sqlite3
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
