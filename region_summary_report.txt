@@ -1,0 +1,14 @@
+Regional Weekly Sales Report
+-------------------------------
+North,14200,Above average
+South,9100,Below average
+East,16700,Above average
+West,10800,Below average
+Central,12400,Below average
+-------------------------------
+Regional Weekly Sales Summary.
+-------------------------------
+Total Sales:63,200
+Average Sales:12,640.0
+Maximum Sales:Region:East,Sales:16700
+Minimum Sales:Region:South,Sales:9100
