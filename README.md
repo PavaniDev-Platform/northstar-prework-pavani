@@ -26,3 +26,12 @@ This project analyzes weekly sales data for five regions: North, South, East, We
 The average sales across all regions were 12,640. The **East** and **North** regions performed above average, while **West**,**Central**, and **South** performed below average.
 
 The **East** region had the highest sales at 16700, and the **South** region had the lowest sales at 9100.
+
+<br />
+
+## **The AI Use Note:**
+
+
+Used AI to learn dictionary-based techniques for identifying the region names(key) with the minimum and maximum values. While I was already familiar with `idxmin()` and `idxmax()` in pandas, this helped me understand how to apply the same concept to Python dictionaries.
+
+I used WYSIWYG Markdown Editor an extension in VSCode to help me better present my README.md and other markdown files.During this used AI to learn basic markdown formatting.
