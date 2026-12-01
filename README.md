@@ -34,4 +34,4 @@ The **East** region had the highest sales at 16700, and the **South** region had
 
 Used AI to learn dictionary-based techniques for identifying the region names(key) with the minimum and maximum values. While I was already familiar with `idxmin()` and `idxmax()` in pandas, this helped me understand how to apply the same concept to Python dictionaries.
 
-I used WYSIWYG Markdown Editor an extension in VSCode to help me better present my README.md and other markdown files.During this used AI to learn basic markdown formatting.
+I used WYSIWYG Markdown Editor an extension in VSCode to help me better present my README.md and other markdown files.During this process used AI to learn basic markdown formatting.
